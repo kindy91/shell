@@ -1,12 +1,16 @@
 <mat-card>
-  <mat-card-title>This is the shell</mat-card-title>
+  <mat-card-header>
+    <mat-card-title>This is the shell</mat-card-title>
+  </mat-card-header>
 
   <mat-card-content>
     <p>Here is the content of the application</p>
     <button type="button" matButton="elevated" color="primary" routerLink="internal">
       Go to internal route
     </button>
-    <button type="button" matButton="elevated" color="primary">Go to microfrontend route</button>
+    <button type="button" matButton="elevated" color="primary" routerLink="mf1-external">
+      Go to microfrontend route
+    </button>
 
     <router-outlet />
   </mat-card-content>
